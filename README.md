@@ -1,4 +1,3 @@
-# Flowgorithm-24-mavzu-uyga-vazifasi
 # Flowgorithm — 24-dars uy vazifasi
 
 **Bajardi:** Nishanboyeva  
